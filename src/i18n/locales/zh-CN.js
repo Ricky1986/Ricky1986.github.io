@@ -1,4 +1,6 @@
 import privateCloudShot from '../../assets/thin-glass.webp'
+import cexShot from '../../assets/cex.webp'
+import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
 
 export default {
   meta: {
@@ -34,7 +36,7 @@ export default {
     ],
   },
   work: {
-    title: '精选作品',
+    title: '作品',
     desc: '从交易终端到私有云，再到知识付费与交付工具，关注的都是同一件事：数据要准、系统要稳、界面要快。',
     moreTitle: 'More / 其他项目',
     projects: [
@@ -46,6 +48,10 @@ export default {
         links: [
           { label: '主站链接', url: 'https://x.claycms.com' },
           { label: 'Hyperliquid 版', url: 'https://h.claycms.com' },
+        ],
+        images: [
+          { src: cexShot, alt: 'ClayCMS 交易所主站界面截图', href: 'https://x.claycms.com' },
+          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid 合约终端界面截图', href: 'https://h.claycms.com' },
         ],
         stats: [
           '主站 / Hyperliquid <b>双端</b>',

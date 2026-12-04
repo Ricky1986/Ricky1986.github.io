@@ -1,11 +1,25 @@
 <script setup>
-defineProps({
+import { computed } from 'vue'
+
+const props = defineProps({
   project: { type: Object, required: true },
+})
+
+const shots = computed(() => {
+  if (props.project.images && props.project.images.length) return props.project.images
+  if (props.project.image) {
+    return [{
+      src: props.project.image,
+      alt: props.project.imageAlt || props.project.title,
+      href: props.project.links && props.project.links.length ? props.project.links[0].url : undefined,
+    }]
+  }
+  return []
 })
 </script>
 
 <template>
-  <article class="project" :class="{ 'has-shot': project.image }" v-reveal>
+  <article class="project" :class="{ 'has-shot': shots.length }" v-reveal>
     <div class="project-top">
       <span class="idx">{{ project.idx }}</span>
       <div>
@@ -33,12 +47,11 @@ defineProps({
           <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
         </div>
       </div>
-      <figure v-if="project.image" class="project-shot">
-        <a v-if="project.links && project.links.length" :href="project.links[0].url" target="_blank"
+      <figure v-if="shots.length" class="project-shots">
+        <a v-for="shot in shots" :key="shot.src" class="project-shot" :href="shot.href" target="_blank"
           rel="noopener noreferrer">
-          <img :src="project.image" :alt="project.imageAlt || project.title" loading="lazy" decoding="async" />
+          <img :src="shot.src" :alt="shot.alt || project.title" loading="lazy" decoding="async" />
         </a>
-        <img v-else :src="project.image" :alt="project.imageAlt || project.title" loading="lazy" decoding="async" />
       </figure>
     </div>
   </article>
@@ -143,17 +156,19 @@ h3 {
   height: 12px;
 }
 
-.project-shot {
+.project-shots {
+  display: grid;
+  gap: 10px;
   margin: 14px 0 0;
 }
 
-.project-shot a {
+.project-shot {
   display: block;
   border-radius: 10px;
   transition: transform .2s ease;
 }
 
-.project-shot a:hover {
+.project-shot[href]:hover {
   transform: translateY(-2px);
 }
 

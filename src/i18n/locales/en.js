@@ -1,4 +1,6 @@
 import privateCloudShot from '../../assets/thin-glass.webp'
+import cexShot from '../../assets/cex.webp'
+import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
 
 export default {
   meta: {
@@ -46,6 +48,10 @@ export default {
         links: [
           { label: 'Main site link', url: 'https://x.claycms.com' },
           { label: 'Hyperliquid', url: 'https://h.claycms.com' },
+        ],
+        images: [
+          { src: cexShot, alt: 'ClayCMS Exchange main site interface', href: 'https://x.claycms.com' },
+          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid perpetuals terminal interface', href: 'https://h.claycms.com' },
         ],
         stats: [
           'Main site / Hyperliquid <b>two apps</b>',
