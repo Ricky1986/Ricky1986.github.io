@@ -1,6 +1,7 @@
 import privateCloudShot from '../../assets/thin-glass.webp'
 import cexShot from '../../assets/cex.webp'
 import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
+import nftShot from '../../assets/nft.webp'
 
 export default {
   meta: {
@@ -42,26 +43,6 @@ export default {
     projects: [
       {
         idx: '01',
-        title: 'ClayCMS Exchange',
-        role: 'Centralized crypto exchange · Hyperliquid perpetuals terminal',
-        desc: 'A centralized digital asset exchange with P2P trading, one-click buy, instant swap and security verification. The Hyperliquid edition is a perpetuals trading terminal built on the decentralized Hyperliquid protocol, covering accounts, wallets, positions and order flow.',
-        links: [
-          { label: 'Main site link', url: 'https://x.claycms.com' },
-          { label: 'Hyperliquid', url: 'https://h.claycms.com' },
-        ],
-        images: [
-          { src: cexShot, alt: 'ClayCMS Exchange main site interface', href: 'https://x.claycms.com' },
-          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid perpetuals terminal interface', href: 'https://h.claycms.com' },
-        ],
-        stats: [
-          'Main site / Hyperliquid <b>two apps</b>',
-          'LCP <b>1400 → 720ms</b>',
-          'First load <b>452KB → 146KB gzip</b>',
-        ],
-        tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
-      },
-      {
-        idx: '02',
         title: 'ClayCMS Private Cloud',
         role: 'Private cloud drive · Web / desktop / mobile',
         desc: 'A private cloud product benchmarked against fnOS and Nextcloud: a TikTok-style desktop video player on the web, cloud notes and short videos on mobile, with the same capabilities extended to desktop and mobile.',
@@ -72,11 +53,32 @@ export default {
         tags: ['Go', 'uni-app x', 'Vue 3', 'Electron', 'Docker'],
       },
       {
+        idx: '02',
+        title: 'ClayCMS Exchange',
+        role: 'Centralized crypto exchange · Hyperliquid perpetuals terminal',
+        desc: 'A centralized digital asset exchange with P2P trading, one-click buy, instant swap and security verification. The Hyperliquid edition is a perpetuals trading terminal built on the decentralized Hyperliquid protocol, covering accounts, wallets, positions and order flow.',
+        links: [
+          { label: 'Main site link', url: 'https://x.claycms.com/trade' },
+          { label: 'Hyperliquid', url: 'https://h.claycms.com' },
+        ],
+        images: [
+          { src: cexShot, alt: 'ClayCMS Exchange main site interface', href: 'https://x.claycms.com/trade' },
+          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid perpetuals terminal interface', href: 'https://h.claycms.com' },
+        ],
+        stats: [
+          'Main site / Hyperliquid <b>two apps</b>',
+          'First load <b>452KB → 146KB gzip</b>',
+        ],
+        tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
+      },
+      {
         idx: '03',
         title: 'ClayCMS NFT',
         role: 'ERC721 digital collectibles marketplace',
         desc: 'An Ethereum-based NFT app covering upload, display, minting, listing and buying, with ownership of minting, order-taking and wallet interactions.',
         links: [{ label: 'Link', url: 'https://nft.claycms.com' }],
+        image: nftShot,
+        imageAlt: 'ClayCMS NFT marketplace interface',
         stats: ['React <b>18</b>', 'ethers <b>v5</b>', '<b>Jest</b> + Testing Library'],
         tags: ['Go', 'React', 'Ethers.js', 'IPFS / Pinata', 'Solidity'],
       },

@@ -88,9 +88,9 @@ const shots = computed(() => {
   gap: 26px;
 }
 
-/* 多图并排时，文字变窄，图片区占剩余宽度 */
+/* 多图并排时，文字变窄，图片区固定较窄宽度 */
 .project.has-gallery .project-body {
-  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 560px;
 }
 
 .project-main {
@@ -175,11 +175,6 @@ h3 {
 .project-shot {
   display: block;
   border-radius: 10px;
-  transition: transform .2s ease;
-}
-
-.project-shot[href]:hover {
-  transform: translateY(-2px);
 }
 
 .project-shot img {
@@ -190,6 +185,11 @@ h3 {
   border-radius: 10px;
   background: var(--surface-2);
   box-shadow: 0 14px 36px rgba(0, 0, 0, .32);
+  transition: border-color .2s ease;
+}
+
+.project-shot[href]:hover img {
+  border-color: var(--accent);
 }
 
 .stats {

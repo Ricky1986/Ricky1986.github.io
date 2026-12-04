@@ -1,6 +1,7 @@
 import privateCloudShot from '../../assets/thin-glass.webp'
 import cexShot from '../../assets/cex.webp'
 import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
+import nftShot from '../../assets/nft.webp'
 
 export default {
   meta: {
@@ -42,26 +43,6 @@ export default {
     projects: [
       {
         idx: '01',
-        title: 'ClayCMS 交易所',
-        role: '中心化数字资产交易所 · Hyperliquid 合约终端',
-        desc: '中心化数字资产交易所，包含 P2P 交易、一键买币、闪兑与安全验证；Hyperliquid 版是基于去中心化永续合约协议构建的合约交易终端，接入行情与交易接口，覆盖账户、钱包、仓位与下单流程。',
-        links: [
-          { label: '主站链接', url: 'https://x.claycms.com' },
-          { label: 'Hyperliquid 版', url: 'https://h.claycms.com' },
-        ],
-        images: [
-          { src: cexShot, alt: 'ClayCMS 交易所主站界面截图', href: 'https://x.claycms.com' },
-          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid 合约终端界面截图', href: 'https://h.claycms.com' },
-        ],
-        stats: [
-          '主站 / Hyperliquid <b>双端</b>',
-          'LCP <b>1400 → 720ms</b>',
-          '首屏 <b>452KB → 146KB gzip</b>',
-        ],
-        tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
-      },
-      {
-        idx: '02',
         title: 'ClayCMS 私有云',
         role: '私有云网盘 · Web / 桌面 / 移动',
         desc: '对标飞牛 NAS、Nextcloud 的私有云产品，网页端包含仿抖音 PC 版的视频播放界面，APP 端包含云笔记与短视频功能，同一套能力延伸到桌面端与移动端。',
@@ -72,11 +53,32 @@ export default {
         tags: ['Go', 'uni-app x', 'Vue 3', 'Electron', 'Docker'],
       },
       {
+        idx: '02',
+        title: 'ClayCMS 交易所',
+        role: '中心化数字资产交易所 · Hyperliquid 合约终端',
+        desc: '中心化数字资产交易所，包含 P2P 交易、一键买币、闪兑与安全验证；Hyperliquid 版是基于去中心化永续合约协议构建的合约交易终端，接入行情与交易接口，覆盖账户、钱包、仓位与下单流程。',
+        links: [
+          { label: '主站链接', url: 'https://x.claycms.com/trade' },
+          { label: 'Hyperliquid 版', url: 'https://h.claycms.com' },
+        ],
+        images: [
+          { src: cexShot, alt: 'ClayCMS 交易所主站界面截图', href: 'https://x.claycms.com/trade' },
+          { src: cexHyperliquidShot, alt: 'ClayCMS Hyperliquid 合约终端界面截图', href: 'https://h.claycms.com' },
+        ],
+        stats: [
+          '主站 / Hyperliquid <b>双端</b>',
+          '首屏 <b>452KB → 146KB gzip</b>',
+        ],
+        tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
+      },
+      {
         idx: '03',
         title: 'ClayCMS NFT',
         role: 'ERC721 数字藏品交易市场',
         desc: '基于 Ethereum 的 NFT 交易应用，覆盖上传、展示、铸造、上架与购买，负责铸造、吃单等核心功能与钱包交互。',
         links: [{ label: '链接', url: 'https://nft.claycms.com' }],
+        image: nftShot,
+        imageAlt: 'ClayCMS NFT 交易市场界面截图',
         stats: ['React <b>18</b>', 'ethers <b>v5</b>', '<b>Jest</b> + Testing Library'],
         tags: ['Go', 'React', 'Ethers.js', 'IPFS / Pinata', 'Solidity'],
       },
