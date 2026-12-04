@@ -19,7 +19,7 @@ const shots = computed(() => {
 </script>
 
 <template>
-  <article class="project" :class="{ 'has-shot': shots.length }" v-reveal>
+  <article class="project" :class="{ 'has-shot': shots.length, 'has-gallery': shots.length > 1 }" v-reveal>
     <div class="project-top">
       <span class="idx">{{ project.idx }}</span>
       <div>
@@ -47,7 +47,7 @@ const shots = computed(() => {
           <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
         </div>
       </div>
-      <figure v-if="shots.length" class="project-shots">
+      <figure v-if="shots.length" class="project-shots" :class="{ 'is-multi': shots.length > 1 }">
         <a v-for="shot in shots" :key="shot.src" class="project-shot" :href="shot.href" target="_blank"
           rel="noopener noreferrer">
           <img :src="shot.src" :alt="shot.alt || project.title" loading="lazy" decoding="async" />
@@ -86,6 +86,11 @@ const shots = computed(() => {
   grid-template-columns: minmax(0, 1fr) 320px;
   align-items: start;
   gap: 26px;
+}
+
+/* 多图并排时，文字变窄，图片区占剩余宽度 */
+.project.has-gallery .project-body {
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
 }
 
 .project-main {
@@ -162,6 +167,11 @@ h3 {
   margin: 14px 0 0;
 }
 
+.project-shots.is-multi {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
 .project-shot {
   display: block;
   border-radius: 10px;
@@ -227,6 +237,12 @@ h3 {
 
   .project-shot img {
     max-width: 520px;
+  }
+}
+
+@media (max-width: 560px) {
+  .project-shots.is-multi {
+    grid-template-columns: 1fr;
   }
 }
 
