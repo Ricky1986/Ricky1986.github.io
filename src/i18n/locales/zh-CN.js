@@ -46,7 +46,7 @@ export default {
         title: 'ClayCMS 私有云',
         role: '私有云网盘 · Web / 桌面 / 移动',
         desc: '对标飞牛 NAS、Nextcloud 的私有云产品，网页端包含仿抖音 PC 版的视频播放界面，APP 端包含云笔记与短视频功能，同一套能力延伸到桌面端与移动端。',
-        links: [{ label: '链接', url: 'https://nas.claycms.com' }],
+        links: [{ label: '链接', url: 'https://demo.class4ever.com' }],
         image: privateCloudShot,
         imageAlt: 'ClayCMS 私有云桌面端界面截图',
         stats: ['多端 <b>3</b> 套', '虚拟列表', 'Electron <b>33</b>'],

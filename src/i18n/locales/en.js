@@ -46,7 +46,7 @@ export default {
         title: 'ClayCMS Private Cloud',
         role: 'Private cloud drive · Web / desktop / mobile',
         desc: 'A private cloud product benchmarked against fnOS and Nextcloud: a TikTok-style desktop video player on the web, cloud notes and short videos on mobile, with the same capabilities extended to desktop and mobile.',
-        links: [{ label: 'Link', url: 'https://nas.claycms.com' }],
+        links: [{ label: 'Link', url: 'https://demo.class4ever.com' }],
         image: privateCloudShot,
         imageAlt: 'ClayCMS Private Cloud desktop interface',
         stats: ['<b>3</b> platforms', 'Virtual lists', 'Electron <b>33</b>'],
