@@ -8,7 +8,7 @@ export default {
     title: 'Ricky C. — 全栈程序员',
     description: 'Ricky C.（张里琦），全栈程序员。后端 Go / PHP，前端 Vue、uni-app x、React，20 年编程经验，现居北京，寻找远程工作。',
     ogTitle: 'Ricky C. — 全栈程序员',
-    ogDescription: 'Go 后端 · Vue / React 前端 · 远程工作',
+    ogDescription: 'Go / PHP 后端 · Vue / React 前端',
   },
   common: {
     skip: '跳到主要内容',
@@ -27,11 +27,9 @@ export default {
   hero: {
     eyebrow: '北京 · 全栈程序员',
     cnName: '张里琦',
-    lede: '我是 Ricky C.（张里琦），一名全栈程序员。后端以 <strong>Go</strong> 为主；前端覆盖 <strong>Vue / uni-app x / React</strong> 与多端交付。',
+    lede: '我是 Ricky C.（张里琦），一名全栈程序员。后端以 <strong>Go 和 PHP</strong> 为主；前端覆盖 <strong>Vue / uni-app x / React</strong> 与多端交付。',
     ctaWork: '查看作品',
     metrics: [
-      { num: '20', unit: '年', label: '编程经验' },
-      { num: '3', unit: '个', label: '核心产品' },
       { num: '2000', unit: '万', label: '单表数据' },
       { num: '0.1', unit: 's', label: '查询耗时' },
     ],
@@ -43,12 +41,12 @@ export default {
     projects: [
       {
         idx: '01',
-        title: 'ClayCMS 私有云',
+        title: '可类云',
         role: '私有云网盘 · Web / 桌面 / 移动',
         desc: '对标飞牛 NAS、Nextcloud 的私有云产品，网页端包含仿抖音 PC 版的视频播放界面，APP 端包含云笔记与短视频功能，同一套能力延伸到桌面端与移动端。',
         links: [{ label: '链接', url: 'https://demo.class4ever.com' }],
         image: privateCloudShot,
-        imageAlt: 'ClayCMS 私有云桌面端界面截图',
+        imageAlt: '可类云桌面端界面截图',
         stats: ['多端 <b>3</b> 套', '虚拟列表', 'Electron <b>33</b>'],
         tags: ['Go', 'uni-app x', 'Vue 3', 'Electron', 'Docker'],
       },
@@ -151,7 +149,7 @@ export default {
   },
   stack: {
     title: '技术栈',
-    desc: '日常真正在用的东西。后端以 Go 为主，前端覆盖 Vue / React / uni-app x，也把 Docker、监控和 AI 工具放进日常工作流。',
+    desc: '日常真正在用的东西。后端以 Go 和 PHP 为主，前端覆盖 Vue / React / uni-app x，也把 Docker、监控和 AI 工具放进日常工作流。',
     groups: [
       { title: '语言', items: ['Go', 'PHP', 'JavaScript (ES6+)', 'TypeScript', 'Java / Python'] },
       { title: '后端 & 数据', items: ['Gin', 'Laravel', 'Swoole', 'MySQL', 'Redis Cluster', 'Kafka', 'RocketMQ'] },
@@ -183,7 +181,7 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / 张里琦',
     role: '全栈程序员 · 北京',
-    focus: 'Go 后端 · Vue / React 前端 · 远程工作',
+    focus: 'Go / PHP 后端 · Vue / React 前端',
     commits: [
       'feat: Hyperliquid 合约终端接入',
       'perf: 2000 万单表查询降至 0.1s',

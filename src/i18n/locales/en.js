@@ -8,7 +8,7 @@ export default {
     title: 'Ricky C. — Full-stack Engineer',
     description: 'Ricky C. (Zhang Liqi), a full-stack engineer working in Go and PHP on the backend and Vue, uni-app x and React on the frontend. 20 years of programming experience, based in Beijing and open to remote work.',
     ogTitle: 'Ricky C. — Full-stack Engineer',
-    ogDescription: 'Go backend · Vue / React frontend · Remote',
+    ogDescription: 'Go / PHP backend · Vue / React frontend',
   },
   common: {
     skip: 'Skip to main content',
@@ -27,11 +27,9 @@ export default {
   hero: {
     eyebrow: 'Beijing · Full-stack Engineer',
     cnName: 'Zhang Liqi',
-    lede: 'I\'m Ricky C. (Zhang Liqi), a full-stack engineer. On the backend I work mainly in <strong>Go</strong>; on the frontend I cover <strong>Vue / uni-app x / React</strong> and multi-platform delivery.',
+    lede: 'I\'m Ricky C. (Zhang Liqi), a full-stack engineer. On the backend I work mainly in <strong>Go and PHP</strong>; on the frontend I cover <strong>Vue / uni-app x / React</strong> and multi-platform delivery.',
     ctaWork: 'View work',
     metrics: [
-      { num: '20', unit: 'yrs', label: 'Programming' },
-      { num: '3', unit: '', label: 'Core products' },
       { num: '20M', unit: 'rows', label: 'Largest table' },
       { num: '0.1', unit: 's', label: 'Query time' },
     ],
@@ -43,12 +41,12 @@ export default {
     projects: [
       {
         idx: '01',
-        title: 'ClayCMS Private Cloud',
+        title: 'Kelei Cloud',
         role: 'Private cloud drive · Web / desktop / mobile',
         desc: 'A private cloud product benchmarked against fnOS and Nextcloud: a TikTok-style desktop video player on the web, cloud notes and short videos on mobile, with the same capabilities extended to desktop and mobile.',
         links: [{ label: 'Link', url: 'https://demo.class4ever.com' }],
         image: privateCloudShot,
-        imageAlt: 'ClayCMS Private Cloud desktop interface',
+        imageAlt: 'Kelei Cloud desktop interface',
         stats: ['<b>3</b> platforms', 'Virtual lists', 'Electron <b>33</b>'],
         tags: ['Go', 'uni-app x', 'Vue 3', 'Electron', 'Docker'],
       },
@@ -151,7 +149,7 @@ export default {
   },
   stack: {
     title: 'Stack',
-    desc: 'What I actually use day to day. Go on the backend, Vue / React / uni-app x on the frontend, with Docker, monitoring and AI tooling in the daily workflow.',
+    desc: 'What I actually use day to day. Go and PHP on the backend, Vue / React / uni-app x on the frontend, with Docker, monitoring and AI tooling in the daily workflow.',
     groups: [
       { title: 'Languages', items: ['Go', 'PHP', 'JavaScript (ES6+)', 'TypeScript', 'Java / Python'] },
       { title: 'Backend & data', items: ['Gin', 'Laravel', 'Swoole', 'MySQL', 'Redis Cluster', 'Kafka', 'RocketMQ'] },
@@ -183,7 +181,7 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / Zhang Liqi',
     role: 'Full-stack Engineer · Beijing',
-    focus: 'Go backend · Vue / React frontend · Remote',
+    focus: 'Go / PHP backend · Vue / React frontend',
     commits: [
       'feat: Hyperliquid perpetuals terminal',
       'perf: 20M-row query down to 0.1s',

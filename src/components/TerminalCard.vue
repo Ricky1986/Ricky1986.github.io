@@ -18,8 +18,8 @@ const { t } = useI18n()
 {{ t('terminal.focus') }}
 
 <span class="p">$</span> ls <span class="k">stack/</span>
-vue  react  typescript  vite  node
-ethers  canvas  websocket  echarts
+go  php  mysql  vue  react  typescript
+vite  node  ethers  canvas  websocket  echarts
 
 <span class="p">$</span> git log <span class="s">--oneline -3</span>
 <span class="c">●</span> {{ t('terminal.commits.0') }}

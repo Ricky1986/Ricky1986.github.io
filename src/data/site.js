@@ -1,4 +1,4 @@
-export const email = 'ricky1986@gmail.com'
+export const email = '9428658@QQ.com'
 
 // 友链内容与语言无关，保持在一处维护
 export const links = [
