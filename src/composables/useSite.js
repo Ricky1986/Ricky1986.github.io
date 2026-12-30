@@ -15,7 +15,6 @@ export function useSite() {
 
   return {
     nav: section('nav'),
-    metrics: section('hero.metrics'),
     heroLede: section('hero.lede'),
     projects: section('work.projects'),
     moreProjects: section('work.moreProjects'),

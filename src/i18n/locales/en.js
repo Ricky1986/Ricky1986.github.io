@@ -8,9 +8,9 @@ import neonBreakerShot from '../../assets/neon-breaker.webp'
 export default {
   meta: {
     title: 'Ricky C. — Full-stack Engineer',
-    description: 'Ricky C. (Zhang Liqi), a full-stack engineer working in Go and PHP on the backend and Vue, uni-app x and React on the frontend. 20 years of programming experience, based in Beijing and open to remote work.',
+    description: 'Ricky C. (Zhang Liqi), a full-stack engineer working in Go and PHP on the backend, Vue, uni-app x and React on the frontend, and Cocos2d-JS for mini-games. 20 years of programming experience, based in Beijing and open to remote work.',
     ogTitle: 'Ricky C. — Full-stack Engineer',
-    ogDescription: 'Go / PHP backend · Vue / React frontend',
+    ogDescription: 'Go / PHP backend · Vue / React frontend · Cocos mini-games',
   },
   common: {
     skip: 'Skip to main content',
@@ -29,12 +29,8 @@ export default {
   hero: {
     eyebrow: 'Beijing · Full-stack Engineer',
     cnName: 'Zhang Liqi',
-    lede: 'I\'m Ricky C. (Zhang Liqi), a full-stack engineer. On the backend I work mainly in <strong>Go and PHP</strong>; on the frontend I cover <strong>Vue / uni-app x / React</strong> and multi-platform delivery.',
+    lede: 'I\'m Ricky C. (Zhang Liqi), a full-stack engineer. On the backend I work mainly in <strong>Go and PHP</strong>; on the frontend I cover <strong>Vue / uni-app x / React</strong> and multi-platform delivery, and I also build mini-games with <strong>Cocos2d-JS</strong>.',
     ctaWork: 'View work',
-    metrics: [
-      { num: '20M', unit: 'rows', label: 'Largest table' },
-      { num: '0.1', unit: 's', label: 'Query time' },
-    ],
   },
   work: {
     title: 'Selected Work',
@@ -212,11 +208,10 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / Zhang Liqi',
     role: 'Full-stack Engineer · Beijing',
-    focus: 'Go / PHP backend · Vue / React frontend',
+    focus: 'Go / PHP backend · Vue / React frontend · Cocos games',
     commits: [
       'feat: Hyperliquid perpetuals terminal',
-      'perf: 20M-row query down to 0.1s',
-      'feat: one-click buy adapter for payments',
+      'feat: Neon Breaker brick-breaker mini-game',
     ],
   },
 }

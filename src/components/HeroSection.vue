@@ -4,7 +4,7 @@ import { useSite } from '../composables/useSite'
 import TerminalCard from './TerminalCard.vue'
 
 const { t } = useI18n()
-const { metrics, heroLede } = useSite()
+const { heroLede } = useSite()
 </script>
 
 <template>
@@ -23,12 +23,6 @@ const { metrics, heroLede } = useSite()
             <path d="M3 8h10M9 4l4 4-4 4" />
           </svg>
         </a>
-      </div>
-      <div class="metrics">
-        <div v-for="metric in metrics" :key="metric.label" class="metric">
-          <span class="num">{{ metric.num }}<em>{{ metric.unit }}</em></span>
-          <span class="label">{{ metric.label }}</span>
-        </div>
       </div>
     </div>
 
@@ -117,41 +111,6 @@ h1 .cn {
   margin-top: 32px;
 }
 
-.metrics {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-  margin-top: 46px;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
-}
-
-.metric .num {
-  display: block;
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: -.02em;
-  color: var(--text);
-}
-
-.metric .num em {
-  font-style: normal;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--muted);
-  margin-left: 2px;
-}
-
-.metric .label {
-  display: block;
-  margin-top: 2px;
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--dim);
-}
-
 @media (max-width: 980px) {
   .hero {
     grid-template-columns: 1fr;
@@ -161,12 +120,6 @@ h1 .cn {
   }
 }
 
-@media (max-width: 720px) {
-  .metrics {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px 12px;
-  }
-}
 
 @media (max-width: 420px) {
   h1 {

@@ -1,7 +1,7 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 
-const { t } = useI18n()
+const { t, tm } = useI18n()
 </script>
 
 <template>
@@ -19,12 +19,11 @@ const { t } = useI18n()
 
 <span class="p">$</span> ls <span class="k">stack/</span>
 go  php  mysql  vue  react  typescript
-vite  node  ethers  canvas  websocket  echarts
+vite  node  ethers  cocos  webaudio
+canvas  websocket  echarts
 
-<span class="p">$</span> git log <span class="s">--oneline -3</span>
-<span class="c">●</span> {{ t('terminal.commits.0') }}
-<span class="c">●</span> {{ t('terminal.commits.1') }}
-<span class="c">●</span> {{ t('terminal.commits.2') }}
+<span class="p">$</span> git log <span class="s">--oneline -{{ tm('terminal.commits').length }}</span>
+<span v-for="(commit, i) in tm('terminal.commits')" :key="i"><span class="c">●</span> {{ commit }}<br></span>
 
 <span class="p">$</span> <span class="cursor" aria-hidden="true"></span></pre>
   </div>

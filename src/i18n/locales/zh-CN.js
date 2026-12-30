@@ -8,9 +8,9 @@ import neonBreakerShot from '../../assets/neon-breaker.webp'
 export default {
   meta: {
     title: 'Ricky C. — 全栈程序员',
-    description: 'Ricky C.（张里琦），全栈程序员。后端 Go / PHP，前端 Vue、uni-app x、React，20 年编程经验，现居北京，寻找远程工作。',
+    description: 'Ricky C.（张里琦），全栈程序员。后端 Go / PHP，前端 Vue、uni-app x、React，也能用 Cocos2d-JS 做小游戏，20 年编程经验，现居北京，寻找远程工作。',
     ogTitle: 'Ricky C. — 全栈程序员',
-    ogDescription: 'Go / PHP 后端 · Vue / React 前端',
+    ogDescription: 'Go / PHP 后端 · Vue / React 前端 · Cocos 小游戏',
   },
   common: {
     skip: '跳到主要内容',
@@ -29,12 +29,8 @@ export default {
   hero: {
     eyebrow: '北京 · 全栈程序员',
     cnName: '张里琦',
-    lede: '我是 Ricky C.（张里琦），一名全栈程序员。后端以 <strong>Go 和 PHP</strong> 为主；前端覆盖 <strong>Vue / uni-app x / React</strong> 与多端交付。',
+    lede: '我是 Ricky C.（张里琦），一名全栈程序员。后端以 <strong>Go 和 PHP</strong> 为主；前端覆盖 <strong>Vue / uni-app x / React</strong> 与多端交付，也能用 <strong>Cocos2d-JS</strong> 做小游戏。',
     ctaWork: '查看作品',
-    metrics: [
-      { num: '2000', unit: '万', label: '单表数据' },
-      { num: '0.1', unit: 's', label: '查询耗时' },
-    ],
   },
   work: {
     title: '作品',
@@ -212,11 +208,10 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / 张里琦',
     role: '全栈程序员 · 北京',
-    focus: 'Go / PHP 后端 · Vue / React 前端',
+    focus: 'Go / PHP 后端 · Vue / React 前端 · Cocos 小游戏',
     commits: [
       'feat: Hyperliquid 合约终端接入',
-      'perf: 2000 万单表查询降至 0.1s',
-      'feat: 一键买币 Adapter 统一支付步骤',
+      'feat: 霓虹弹球 Cocos 打砖块小游戏',
     ],
   },
 }
