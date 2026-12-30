@@ -172,7 +172,7 @@ h3 {
 
 .badge {
   display: inline-block;
-  margin-left: 6px;
+  margin-left: 12px;
   padding: 0 8px;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
