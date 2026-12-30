@@ -68,12 +68,11 @@ const shots = computed(() => {
   border: 1px solid var(--line);
   border-radius: 16px;
   background: linear-gradient(180deg, #0b0b0b, #070707);
-  transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+  transition: border-color .25s ease, box-shadow .25s ease;
 }
 
 .project:hover {
   border-color: rgba(62, 224, 143, .28);
-  transform: translateY(-3px);
   box-shadow: 0 22px 50px rgba(0, 0, 0, .35);
 }
 
@@ -247,11 +246,6 @@ h3 {
   border-radius: 10px;
   background: var(--surface-2);
   box-shadow: 0 14px 36px rgba(0, 0, 0, .32);
-  transition: border-color .2s ease;
-}
-
-.project-shot[href]:hover img {
-  border-color: var(--accent);
 }
 
 .stats {

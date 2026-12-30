@@ -188,12 +188,11 @@ export default {
   },
   contact: {
     title: '聊聊后端、前端，或者远程合作',
-    desc: '目前寻找远程工作机会。有合适的岗位，或者只是想交流某个技术问题，都欢迎直接来信。',
+    desc: '目前寻找工作机会。有合适的岗位，欢迎直接添加微信。',
     location: '北京',
-    send: '发送邮件',
-    copy: '复制邮箱',
-    copied: '已复制',
-    copyFailed: '复制失败',
+    wechat: '微信',
+    wechatHint: '扫码添加微信',
+    wechatAlt: 'Ricky C. 的微信二维码',
   },
   links: {
     title: '友情链接',
@@ -208,7 +207,6 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / 张里琦',
     role: '全栈程序员 · 北京',
-    focus: 'Go / PHP 后端 · Vue / React 前端 · Cocos 小游戏',
     commits: [
       'feat: Hyperliquid 合约终端接入',
       'feat: 霓虹弹球 Cocos 打砖块小游戏',

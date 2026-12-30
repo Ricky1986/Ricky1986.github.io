@@ -188,12 +188,11 @@ export default {
   },
   contact: {
     title: 'Let\'s talk backend, frontend or remote work',
-    desc: 'I\'m looking for remote opportunities. If you have a role in mind, or just want to talk through a technical problem, email me directly.',
+    desc: 'I\'m currently looking for job opportunities. If you have a suitable role, feel free to add me on WeChat.',
     location: 'Beijing',
-    send: 'Send email',
-    copy: 'Copy email',
-    copied: 'Copied',
-    copyFailed: 'Copy failed',
+    wechat: 'WeChat',
+    wechatHint: 'Scan to add me',
+    wechatAlt: 'Ricky C.\'s WeChat QR code',
   },
   links: {
     title: 'Elsewhere',
@@ -208,7 +207,6 @@ export default {
     title: 'ricky{\'@\'}beijing — zsh',
     whoami: 'Ricky C. / Zhang Liqi',
     role: 'Full-stack Engineer · Beijing',
-    focus: 'Go / PHP backend · Vue / React frontend · Cocos games',
     commits: [
       'feat: Hyperliquid perpetuals terminal',
       'feat: Neon Breaker brick-breaker mini-game',

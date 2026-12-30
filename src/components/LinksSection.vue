@@ -45,13 +45,12 @@ const { t } = useI18n()
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
-  transition: border-color .25s ease, background .25s ease, transform .25s ease;
+  transition: border-color .25s ease, background .25s ease;
 }
 
 .link-card:hover {
   border-color: rgba(62, 224, 143, .28);
   background: #111111;
-  transform: translateY(-2px);
 }
 
 .link-name {

@@ -14,13 +14,9 @@ const { t, tm } = useI18n()
 {{ t('terminal.whoami') }}
 {{ t('terminal.role') }}
 
-<span class="p">$</span> cat <span class="k">focus.txt</span>
-{{ t('terminal.focus') }}
-
 <span class="p">$</span> ls <span class="k">stack/</span>
 go  php  mysql  vue  react  typescript
-vite  node  ethers  cocos  webaudio
-canvas  websocket  echarts
+node  ethers  cocos  webaudio
 
 <span class="p">$</span> git log <span class="s">--oneline -{{ tm('terminal.commits').length }}</span>
 <span v-for="(commit, i) in tm('terminal.commits')" :key="i"><span class="c">●</span> {{ commit }}<br></span>

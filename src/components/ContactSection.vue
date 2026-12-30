@@ -1,14 +1,8 @@
 <script setup>
-import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { email } from '../data/site'
-import { useCopyEmail } from '../composables/useCopyEmail'
+import wechatQr from '../assets/wechat-qr.png'
 
 const { t } = useI18n()
-const { copied, copy } = useCopyEmail(email)
-const copyLabel = computed(() =>
-  copied.value === 1 ? t('contact.copied') : copied.value === -1 ? t('contact.copyFailed') : t('contact.copy')
-)
 </script>
 
 <template>
@@ -20,21 +14,27 @@ const copyLabel = computed(() =>
         <p>{{ t('contact.desc') }}</p>
         <p class="contact-note">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M2 4h12v8H2z" />
-            <path d="m2 4 6 5 6-5" />
+            <path d="M8 14s4.5-3.6 4.5-7.5a4.5 4.5 0 1 0-9 0C3.5 10.4 8 14 8 14Z" />
+            <circle cx="8" cy="6.5" r="1.5" />
           </svg>
-          <span>{{ email }} · {{ t('contact.location') }}</span>
+          <span>{{ t('contact.location') }}</span>
         </p>
       </div>
-      <div class="contact-links">
-        <a class="btn primary" :href="`mailto:${email}`">
-          {{ t('contact.send') }}
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" />
-          </svg>
-        </a>
-        <button class="btn" type="button" @click="copy">{{ copyLabel }}</button>
-      </div>
+      <figure class="contact-wechat">
+        <img
+          class="wechat-qr"
+          :src="wechatQr"
+          :alt="t('contact.wechatAlt')"
+          width="180"
+          height="180"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>
+          <span class="wechat-title">{{ t('contact.wechat') }}</span>
+          <span class="wechat-hint">{{ t('contact.wechatHint') }}</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 </template>
@@ -67,11 +67,39 @@ const copyLabel = computed(() =>
   font-size: 14px;
 }
 
-.contact-links {
+.contact-wechat {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 14px;
   flex-shrink: 0;
+}
+
+.wechat-qr {
+  width: 180px;
+  height: 180px;
+  padding: 9px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .45);
+}
+
+.contact-wechat figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wechat-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.wechat-hint {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .05em;
+  color: var(--dim);
 }
 
 .contact-note {
@@ -95,10 +123,6 @@ const copyLabel = computed(() =>
     flex-direction: column;
     align-items: flex-start;
     padding: 28px 24px;
-  }
-
-  .contact-links {
-    width: 100%;
   }
 }
 </style>
