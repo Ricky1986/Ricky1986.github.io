@@ -30,7 +30,14 @@ const { projects, moreProjects } = useSite()
 <style scoped>
 .projects {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+}
+
+@media (max-width: 980px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
 }
 
 .more-title {

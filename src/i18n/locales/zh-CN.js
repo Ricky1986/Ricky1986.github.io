@@ -2,6 +2,8 @@ import privateCloudShot from '../../assets/thin-glass.webp'
 import cexShot from '../../assets/cex.webp'
 import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
 import nftShot from '../../assets/nft.webp'
+import fastfoodLeaderboardShot from '../../assets/fastfood-leaderboard.webp'
+import neonBreakerShot from '../../assets/neon-breaker.webp'
 
 export default {
   meta: {
@@ -42,6 +44,7 @@ export default {
       {
         idx: '01',
         title: '可类云',
+        badge: '全栈作品 (Go & Vue)',
         role: '私有云网盘 · Web / 桌面 / 移动',
         desc: '对标飞牛 NAS、Nextcloud 的私有云产品，网页端包含仿抖音 PC 版的视频播放界面，APP 端包含云笔记与短视频功能，同一套能力延伸到桌面端与移动端。',
         links: [{ label: '链接', url: 'https://demo.class4ever.com' }],
@@ -52,7 +55,34 @@ export default {
       },
       {
         idx: '02',
+        half: true,
+        title: '快乐快餐店',
+        badge: '全栈作品 (Node.js & Cocos)',
+        role: 'Cocos 模拟经营小游戏',
+        links: [{ label: '链接', url: 'http://yum.dev.class4ever.com/' }],
+        images: [
+          { src: fastfoodLeaderboardShot, alt: '快乐快餐店营业额排行榜截图', href: 'http://yum.dev.class4ever.com/' },
+        ],
+        stats: ['程序化绘制 <b>零资源</b>', '<b>4</b> 类设备升级', 'Node.js + <b>SQLite</b>'],
+        tags: ['Cocos2d-JS', '原生 JavaScript', 'WebAudio', 'Node.js', 'SQLite'],
+      },
+      {
+        idx: '03',
+        half: true,
+        title: '霓虹弹球',
+        badge: '前端作品 (Cocos2d-JS)',
+        role: 'Cocos 打砖块小游戏',
+        links: [{ label: '链接', url: 'http://dzk.dev.class4ever.com/' }],
+        images: [
+          { src: neonBreakerShot, alt: '霓虹弹球游戏界面截图', href: 'http://dzk.dev.class4ever.com/' },
+        ],
+        stats: ['<b>8</b> 种关卡图案', '<b>13</b> 种合成音效', 'WebGL / Canvas <b>降级</b>'],
+        tags: ['Cocos2d-JS', '原生 JavaScript', 'WebAudio', 'Canvas / WebGL'],
+      },
+      {
+        idx: '04',
         title: 'ClayCMS 交易所',
+        badge: '全栈作品 (Go & Vue)',
         role: '中心化数字资产交易所 · Hyperliquid 合约终端',
         desc: '中心化数字资产交易所，包含 P2P 交易、一键买币、闪兑与安全验证；Hyperliquid 版是基于去中心化永续合约协议构建的合约交易终端，接入行情与交易接口，覆盖账户、钱包、仓位与下单流程。',
         links: [
@@ -70,8 +100,9 @@ export default {
         tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
       },
       {
-        idx: '03',
+        idx: '05',
         title: 'ClayCMS NFT',
+        badge: '全栈作品 (Go & React)',
         role: 'ERC721 数字藏品交易市场',
         desc: '基于 Ethereum 的 NFT 交易应用，覆盖上传、展示、铸造、上架与购买，负责铸造、吃单等核心功能与钱包交互。',
         links: [{ label: '链接', url: 'https://nft.claycms.com' }],

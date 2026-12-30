@@ -19,11 +19,14 @@ const shots = computed(() => {
 </script>
 
 <template>
-  <article class="project" :class="{ 'has-shot': shots.length, 'has-gallery': shots.length > 1 }" v-reveal>
+  <article class="project" :class="{ 'has-shot': shots.length, 'has-gallery': shots.length > 1, 'is-half': project.half }" v-reveal>
     <div class="project-top">
       <span class="idx">{{ project.idx }}</span>
       <div>
-        <h3>{{ project.title }}</h3>
+        <h3>
+          {{ project.title }}
+          <span v-if="project.badge" class="badge">{{ project.badge }}</span>
+        </h3>
         <p class="project-role">{{ project.role }}</p>
       </div>
       <div class="project-side">
@@ -39,7 +42,7 @@ const shots = computed(() => {
     </div>
     <div class="project-body">
       <div class="project-main">
-        <p class="project-desc">{{ project.desc }}</p>
+        <p v-if="project.desc" class="project-desc">{{ project.desc }}</p>
         <div class="stats">
           <span v-for="stat in project.stats" :key="stat" class="stat" v-html="stat"></span>
         </div>
@@ -59,6 +62,7 @@ const shots = computed(() => {
 
 <style scoped>
 .project {
+  grid-column: 1 / -1;
   position: relative;
   padding: 28px 30px;
   border: 1px solid var(--line);
@@ -93,6 +97,47 @@ const shots = computed(() => {
   grid-template-columns: minmax(0, 1fr) 560px;
 }
 
+/* 半宽卡片：占一行一半，指标与标签在左、截图在右，压低卡片高度 */
+.project.is-half {
+  grid-column: auto;
+  padding: 20px 22px;
+}
+
+.project.has-shot.is-half .project-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  align-items: start;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.project.is-half h3 {
+  font-size: 18px;
+}
+
+.project.is-half .project-desc {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.project.is-half .stats {
+  margin-top: 0;
+}
+
+.project.is-half .tags {
+  margin-top: 10px;
+}
+
+.project.is-half .project-shots {
+  margin-top: 0;
+  gap: 8px;
+}
+
+.project.is-half .project-shot img {
+  border-radius: 8px;
+}
+
 .project-main {
   min-width: 0;
 }
@@ -123,6 +168,23 @@ h3 {
   margin-top: 3px;
   font-size: 12.5px;
   color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .04);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.7;
+  letter-spacing: 0;
+  vertical-align: 2px;
+  white-space: nowrap;
 }
 
 .project-desc {
@@ -231,6 +293,10 @@ h3 {
 }
 
 @media (max-width: 980px) {
+  .project {
+    grid-column: 1 / -1;
+  }
+
   .project.has-shot .project-body {
     display: block;
   }
@@ -258,6 +324,14 @@ h3 {
   .project-top .project-side {
     grid-column: 2;
     align-items: flex-start;
+  }
+
+  .project.has-shot.is-half .project-body {
+    display: block;
+  }
+
+  .project.is-half .project-shots {
+    margin-top: 14px;
   }
 }
 </style>

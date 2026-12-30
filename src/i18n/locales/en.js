@@ -2,6 +2,8 @@ import privateCloudShot from '../../assets/thin-glass.webp'
 import cexShot from '../../assets/cex.webp'
 import cexHyperliquidShot from '../../assets/cex-hyperliquid.webp'
 import nftShot from '../../assets/nft.webp'
+import fastfoodLeaderboardShot from '../../assets/fastfood-leaderboard.webp'
+import neonBreakerShot from '../../assets/neon-breaker.webp'
 
 export default {
   meta: {
@@ -42,6 +44,7 @@ export default {
       {
         idx: '01',
         title: 'Kelei Cloud',
+        badge: 'Full-stack (Go & Vue)',
         role: 'Private cloud drive · Web / desktop / mobile',
         desc: 'A private cloud product benchmarked against fnOS and Nextcloud: a TikTok-style desktop video player on the web, cloud notes and short videos on mobile, with the same capabilities extended to desktop and mobile.',
         links: [{ label: 'Link', url: 'https://demo.class4ever.com' }],
@@ -52,7 +55,34 @@ export default {
       },
       {
         idx: '02',
+        half: true,
+        title: 'Happy Fast Food',
+        badge: 'Full-stack (Node.js & Cocos)',
+        role: 'Cocos restaurant tycoon mini-game',
+        links: [{ label: 'Link', url: 'http://yum.dev.class4ever.com/' }],
+        images: [
+          { src: fastfoodLeaderboardShot, alt: 'Happy Fast Food revenue leaderboard', href: 'http://yum.dev.class4ever.com/' },
+        ],
+        stats: ['Procedural art, <b>no assets</b>', '<b>4</b> equipment upgrades', 'Node.js + <b>SQLite</b>'],
+        tags: ['Cocos2d-JS', 'JavaScript', 'WebAudio', 'Node.js', 'SQLite'],
+      },
+      {
+        idx: '03',
+        half: true,
+        title: 'Neon Breaker',
+        badge: 'Frontend (Cocos2d-JS)',
+        role: 'Cocos brick-breaker mini-game',
+        links: [{ label: 'Link', url: 'http://dzk.dev.class4ever.com/' }],
+        images: [
+          { src: neonBreakerShot, alt: 'Neon Breaker gameplay', href: 'http://dzk.dev.class4ever.com/' },
+        ],
+        stats: ['<b>8</b> level patterns', '<b>13</b> synthesized sounds', 'WebGL / Canvas <b>fallback</b>'],
+        tags: ['Cocos2d-JS', 'JavaScript', 'WebAudio', 'Canvas / WebGL'],
+      },
+      {
+        idx: '04',
         title: 'ClayCMS Exchange',
+        badge: 'Full-stack (Go & Vue)',
         role: 'Centralized crypto exchange · Hyperliquid perpetuals terminal',
         desc: 'A centralized digital asset exchange with P2P trading, one-click buy, instant swap and security verification. The Hyperliquid edition is a perpetuals trading terminal built on the decentralized Hyperliquid protocol, covering accounts, wallets, positions and order flow.',
         links: [
@@ -70,8 +100,9 @@ export default {
         tags: ['Go', 'Nuxt 4', 'Vue 3', 'TypeScript', 'WebSocket', 'decimal.js'],
       },
       {
-        idx: '03',
+        idx: '05',
         title: 'ClayCMS NFT',
+        badge: 'Full-stack (Go & React)',
         role: 'ERC721 digital collectibles marketplace',
         desc: 'An Ethereum-based NFT app covering upload, display, minting, listing and buying, with ownership of minting, order-taking and wallet interactions.',
         links: [{ label: 'Link', url: 'https://nft.claycms.com' }],
